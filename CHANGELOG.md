@@ -1,3 +1,14 @@
+## [3.0.2] - 2026-12-02
+
+Verified on Flutter 3.50.1 / Dart 3.14.0. No changes to the slider itself.
+
+### Changed
+- Example app now uses `material_ui: ^1.12.0`. The package's own minimum stays
+  at `^1.7.0`, so apps on any Flutter 3.47+ release can still install it
+  (tests pass against both `material_ui` 1.7.0 and 1.12.0).
+- Documented why the "unmigrated SDK MaterialApp" test imports the deprecated
+  `package:flutter/material.dart`, and silenced the analyzer warning there.
+
 ## [3.0.1] - 2026-10-16
 
 ### Changed

@@ -1,4 +1,8 @@
 import 'package:call_slider_button/call_slider_button.dart';
+// Imported on purpose: the "works inside an unmigrated SDK MaterialApp" test
+// checks that the widget still works in apps that haven't moved to
+// material_ui yet, so it needs the SDK's own (deprecated) Material library.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart' as sdk;
 import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
